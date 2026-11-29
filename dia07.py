@@ -36,7 +36,7 @@ falhas = int(input('Quantas falhas teve o equipamento? '))
 operando = input('Equipamento em operação (s/n)? ')
 
 if disponibilidade < 0.85 or falhas >= 5:
-  print(f'{equipamento}: Crítico')
+    print(f'{equipamento}: Crítico')
 elif disponibilidade < 0.95 or falhas >= 3:
   print(f'{equipamento}: Atenção')
 else:
