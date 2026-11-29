@@ -29,11 +29,11 @@ preventiva = 250
 falta_preventiva = preventiva - (horas_operadas % preventiva)
 
 if falta_preventiva <= 20:
-   print('Urgente: preventiva em breve')
-elif falta_preventiva <= 50 :
-   print('Programar preventiva')
+    print(f'{equipamento} Urgente: preventiva em breve')
+elif falta_preventiva <= 50:
+    print(f'{equipamento} Programar preventiva')
 else:
-   print('Dentro do prazo')
+    print(f'{equipamento} Dentro do prazo')
  
 
      
