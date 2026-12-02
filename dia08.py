@@ -15,7 +15,7 @@
 # print(f'Total: {total}h')
 
 # media = total / 3
-# print(f'Média: {media:.1f}h')
+# print(f'Média: {media:.1f}h'
 
 # horas = int(input('Horas operadas (maior que 0): '))
 
